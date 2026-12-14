@@ -1,0 +1,250 @@
+{
+  "title": "一座小岛的一天",
+  "base": {
+    "shape": "island",
+    "length": 11.6,
+    "width": 9.4,
+    "hill": 1.15
+  },
+  "look": {
+    "preset": "dawn"
+  },
+  "seasons": [
+    {
+      "name": "清晨",
+      "like": "spring",
+      "look": "dawn",
+      "leaf": "#f6e9ec"
+    },
+    {
+      "name": "正午",
+      "like": "summer",
+      "look": "noon",
+      "ground": "#6f7d34"
+    },
+    {
+      "name": "黄昏",
+      "like": "autumn",
+      "look": "dusk",
+      "leaf": "#cf8a35"
+    },
+    {
+      "name": "夜里",
+      "like": "spring",
+      "look": "glow",
+      "leaf": "#c3cff0",
+      "ground": "#27504a"
+    }
+  ],
+  "colors": {
+    "wood": "#6b5745",
+    "roof": "#3d5f5c",
+    "stone": "#90918f"
+  },
+  "parts": {
+    "tree": {
+      "type": "tree",
+      "at": [
+        -2.1,
+        -1.2
+      ],
+      "form": "round",
+      "size": 0.98,
+      "petals": "flat",
+      "bloomSize": 0.92,
+      "click": "season"
+    },
+    "house": {
+      "type": "house",
+      "at": [
+        2.55,
+        -1.5
+      ],
+      "yaw": 66,
+      "size": 0.82,
+      "floors": 1,
+      "eaveLamps": false
+    },
+    "pond": {
+      "type": "pond",
+      "at": [
+        2.35,
+        1.55
+      ],
+      "yaw": 74,
+      "size": 0.62
+    },
+    "rabbit": {
+      "type": "figure",
+      "image": "rabbit",
+      "at": [
+        -0.55,
+        1.7
+      ],
+      "yaw": -14,
+      "height": 1.85,
+      "click": "hop",
+      "idle": "breathe"
+    },
+    "lanterns": {
+      "type": "lanterns",
+      "from": "tree",
+      "to": "house",
+      "count": 5,
+      "sag": 0.3
+    },
+    "lamps": {
+      "type": "lamps",
+      "spots": [
+        [
+          -1.95,
+          3.0,
+          0.95
+        ],
+        [
+          1.25,
+          0.5,
+          0.4
+        ],
+        [
+          4.2,
+          0.35,
+          0.4
+        ]
+      ],
+      "click": "blink"
+    },
+    "swing": {
+      "type": "swing",
+      "at": [
+        -3.75,
+        1.35
+      ],
+      "yaw": -22,
+      "size": 0.72
+    },
+    "steps": {
+      "type": "steps",
+      "path": [
+        [
+          0.5,
+          3.75
+        ],
+        [
+          0.62,
+          2.8
+        ],
+        [
+          0.75,
+          1.9
+        ],
+        [
+          0.8,
+          1.0
+        ],
+        [
+          1.35,
+          0.35
+        ],
+        [
+          1.85,
+          -0.2
+        ]
+      ],
+      "gap": 0.48
+    },
+    "bushes": {
+      "type": "bushes",
+      "spots": [
+        [
+          -4.3,
+          -0.9,
+          0.5,
+          "flower"
+        ],
+        [
+          -3.5,
+          -2.6,
+          0.5
+        ],
+        [
+          -0.35,
+          -3.1,
+          0.5,
+          "flower"
+        ],
+        [
+          4.5,
+          -0.9,
+          0.42,
+          "flower"
+        ],
+        [
+          3.55,
+          2.65,
+          0.34,
+          "flower"
+        ],
+        [
+          -3.2,
+          2.35,
+          0.36,
+          "flower"
+        ],
+        [
+          0.35,
+          -1.35,
+          0.36
+        ]
+      ]
+    },
+    "ferns": {
+      "type": "ferns",
+      "spots": [
+        [
+          -4.4,
+          1.5
+        ],
+        [
+          4.0,
+          -2.6
+        ],
+        [
+          1.6,
+          3.3
+        ]
+      ]
+    },
+    "rocks": {
+      "type": "rocks",
+      "spots": [
+        [
+          -2.55,
+          3.15,
+          0.34
+        ],
+        [
+          1.35,
+          -3.6,
+          0.5
+        ],
+        [
+          4.75,
+          1.0,
+          0.36
+        ]
+      ]
+    },
+    "bamboo": {
+      "type": "bamboo",
+      "spots": [
+        [
+          3.6,
+          -3.1,
+          1.9,
+          8
+        ]
+      ]
+    }
+  }
+}

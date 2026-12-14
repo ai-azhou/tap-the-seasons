@@ -1,0 +1,7 @@
+.cache/
+.DS_Store
+out/
+dist/
+inbox/*
+!inbox/放图的地方.txt
+assets/mine/
